@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import LogoMark from "./LogoMark";
 import s from "./Navigation.module.css";
 
 export default function Navigation() {
@@ -13,7 +14,10 @@ export default function Navigation() {
       <nav className={s.Navigation}>
         <div className={s.layoutContainer}>
           <h1 className={s.logo}>
-            <Link href="/">법률사무소 상무</Link>
+            <Link className={s.logoLink} href="/">
+              <LogoMark className={s.logoMark} />
+              법률사무소 상무
+            </Link>
           </h1>
           <ul className={s.ul}>
             <li className={s.li}>
@@ -41,7 +45,10 @@ export default function Navigation() {
     <nav className={s.Navigation}>
       <div className={s.layoutContainer}>
         <h1 className={s.logo}>
-          <Link href="/">법률사무소 상무</Link>
+          <Link className={s.logoLink} href="/">
+            <LogoMark className={s.logoMark} />
+            법률사무소 상무
+          </Link>
         </h1>
         <ul className={s.ul}>
           <li className={s.li}>

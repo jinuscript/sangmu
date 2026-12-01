@@ -6,6 +6,14 @@ import {
   StrengthSection,
 } from "@/app/(home)/_sections";
 import s from "./HomePage.module.css";
+import { pageMetadata } from "@/app/_lib/pageMetadata";
+
+export const metadata = pageMetadata({
+  title: "송지현 변호사 | 가사·민사·형사 전문 법률사무소 상무",
+  description:
+    "광주에서 활동하는 가사·민사·형사 전문 송지현 변호사입니다. 신속하고 믿을 수 있는 법률 상담을 제공합니다.",
+  path: "/",
+});
 
 export default function HomePage() {
   return (

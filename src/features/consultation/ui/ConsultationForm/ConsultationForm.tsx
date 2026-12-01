@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useActionState, useRef } from "react";
 import submitConsultationAction from "../../action/submitConsultationAction";
 import {
@@ -110,7 +111,12 @@ export default function ConsultationForm() {
       </Field>
 
       <div className={s.row}>
-        <Field label="상담 분야" name="category" required error={errors.category}>
+        <Field
+          label="상담 분야"
+          name="category"
+          required
+          error={errors.category}
+        >
           <select
             id="category"
             name="category"
@@ -174,7 +180,10 @@ export default function ConsultationForm() {
         <legend className={s.legend}>개인정보 수집·이용 동의 (필수)</legend>
         <dl className={s.dl}>
           <dt>수집 항목</dt>
-          <dd>이름, 연락처, 이메일(선택), 연락 가능 시간, 상담 내용</dd>
+          <dd>
+            이름, 연락처, 상담 분야, 상담 내용, 이메일(선택), 연락 가능
+            시간(선택)
+          </dd>
           <dt>이용 목적</dt>
           <dd>법률 상담 신청 접수 및 상담 진행을 위한 연락</dd>
           <dt>보유 기간</dt>
@@ -184,6 +193,11 @@ export default function ConsultationForm() {
         </dl>
         <p className={s.consentNote}>
           동의를 거부하실 수 있으나, 거부하시면 온라인 상담 신청이 불가합니다.
+          자세한 내용은{" "}
+          <Link href="/privacy" target="_blank" className={s.privacyLink}>
+            개인정보처리방침
+          </Link>
+          을 확인해 주세요.
         </p>
         <label className={s.checkboxLabel}>
           <input

@@ -10,6 +10,7 @@
     "postbuild": "next-sitemap"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "jotai": "^2.12.2",
     "next": "15.2.9",
     "next-sitemap": "^4.2.3",

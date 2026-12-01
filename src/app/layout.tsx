@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { Provider as JotaiProvider } from "jotai";
 import { Footer, Navigation, SideMenu } from "@/components";
 import "@/styles/globals.css";
@@ -47,6 +48,7 @@ export default function RootLayout({
           <Footer />
           <SideMenu />
         </JotaiProvider>
+        <Analytics />
       </body>
     </html>
   );

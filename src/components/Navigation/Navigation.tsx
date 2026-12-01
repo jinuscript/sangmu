@@ -13,12 +13,12 @@ export default function Navigation() {
     return (
       <nav className={s.Navigation}>
         <div className={s.layoutContainer}>
-          <h1 className={s.logo}>
+          <div className={s.logo}>
             <Link className={s.logoLink} href="/">
               <LogoMark className={s.logoMark} />
               법률사무소 상무
             </Link>
-          </h1>
+          </div>
           <ul className={s.ul}>
             <li className={s.li}>
               <Link className={s.link} href="/practice-areas/family-law">
@@ -44,12 +44,12 @@ export default function Navigation() {
   return (
     <nav className={s.Navigation}>
       <div className={s.layoutContainer}>
-        <h1 className={s.logo}>
+        <div className={s.logo}>
           <Link className={s.logoLink} href="/">
             <LogoMark className={s.logoMark} />
             법률사무소 상무
           </Link>
-        </h1>
+        </div>
         <ul className={s.ul}>
           <li className={s.li}>
             <Link className={s.link} href="/#1">

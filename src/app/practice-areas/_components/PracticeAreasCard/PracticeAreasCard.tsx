@@ -18,7 +18,7 @@ export default function PracticeAreasCard({
       }`}
     >
       <div className={s.layoutContainer}>
-        <p className={s.title}>{title}</p>
+        <h2 className={s.title}>{title}</h2>
         <div>
           <p className={s.content}>{content}</p>
         </div>

@@ -7,7 +7,7 @@ export default function LocationSection() {
   return (
     <section className={s.LocationSection} id="4">
       <div className={s.layoutContainer}>
-        <p className={s.title}>찾아오시는 길</p>
+        <h2 className={s.title}>찾아오시는 길</h2>
 
         <div className={s.imgContainer}>
           <div

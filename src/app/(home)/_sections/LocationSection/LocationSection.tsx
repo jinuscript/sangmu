@@ -21,7 +21,7 @@ export default function LocationSection() {
           <Image
             className={s.img}
             src="/home/법률사무소상무.png"
-            alt=""
+            alt="법률사무소 상무 위치 지도: 광주 동구 동명로 101-1 광주지방변호사회관 302호"
             width={1500}
             height={800}
           />

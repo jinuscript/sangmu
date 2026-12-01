@@ -13,7 +13,7 @@ export default function IntroSection() {
           <Image
             className={s.profileImg}
             src="/home/profile.jpg"
-            alt=""
+            alt="송지현 대표변호사"
             width={640}
             height={960}
           />

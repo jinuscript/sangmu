@@ -1,9 +1,19 @@
+import Image from "next/image";
 import s from "./HeroSection.module.css";
 
 export default function HeroSection() {
   return (
     <section className={s.HeroSection}>
       <div className={s.hero}>
+        {/* 첫 화면(LCP) 이미지: 화면 크기별 리사이즈·WebP/AVIF 변환·preload */}
+        <Image
+          className={s.bgImage}
+          src="/home/hero.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+        />
         <div className={s.overlay} />
 
         <div className={s.titleContainer}>

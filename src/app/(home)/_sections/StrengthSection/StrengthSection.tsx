@@ -1,5 +1,5 @@
-import { StrengthCard } from '@/app/(home)/_components';
-import s from './StrengthSection.module.css';
+import { StrengthCard } from "@/app/(home)/_components";
+import s from "./StrengthSection.module.css";
 
 export default function StrengthSection() {
   return (

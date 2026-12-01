@@ -15,7 +15,7 @@ export default function ConsultationPage() {
       {/* 상단 배너 */}
       <div className={s.banner}>
         <div className={s.overlay}>
-          <h2 className={s.title}>온라인 상담 신청</h2>
+          <h1 className={s.title}>온라인 상담 신청</h1>
         </div>
       </div>
 

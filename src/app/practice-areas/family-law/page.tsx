@@ -16,7 +16,7 @@ export default async function PracticeAreasPage() {
       {/* 상단 배너 */}
       <div className={s.banner}>
         <div className={s.overlay}>
-          <h2 className={s.title}>가사</h2>
+          <h1 className={s.title}>가사</h1>
         </div>
       </div>
 

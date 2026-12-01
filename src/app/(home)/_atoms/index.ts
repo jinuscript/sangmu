@@ -1,1 +1,1 @@
-export { default as useServiceTypeAtom } from './useServiceTypeAtom/useServiceTypeAtom';
+export { default as useServiceTypeAtom } from "./useServiceTypeAtom/useServiceTypeAtom";

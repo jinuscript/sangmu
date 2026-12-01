@@ -13,7 +13,7 @@ export default function PrivacyPage() {
     <main>
       <div className={s.banner}>
         <div className={s.overlay}>
-          <h2 className={s.title}>개인정보처리방침</h2>
+          <h1 className={s.title}>개인정보처리방침</h1>
         </div>
       </div>
 
@@ -26,7 +26,7 @@ export default function PrivacyPage() {
         </p>
 
         <section className={s.section}>
-          <h3 className={s.heading}>1. 개인정보의 처리 목적</h3>
+          <h2 className={s.heading}>1. 개인정보의 처리 목적</h2>
           <p>
             사무소는 홈페이지의 온라인 상담 신청을 통해 받은 개인정보를 법률
             상담 신청 접수, 상담 진행을 위한 연락 및 상담 내용 확인 목적으로만
@@ -36,9 +36,9 @@ export default function PrivacyPage() {
         </section>
 
         <section className={s.section}>
-          <h3 className={s.heading}>
+          <h2 className={s.heading}>
             2. 처리하는 개인정보의 항목 및 수집 방법
-          </h3>
+          </h2>
           <ul className={s.list}>
             <li>필수 항목: 이름, 연락처, 상담 분야, 상담 내용</li>
             <li>선택 항목: 이메일, 연락 가능 시간</li>
@@ -55,7 +55,7 @@ export default function PrivacyPage() {
         </section>
 
         <section className={s.section}>
-          <h3 className={s.heading}>3. 개인정보의 보유 및 이용 기간</h3>
+          <h2 className={s.heading}>3. 개인정보의 보유 및 이용 기간</h2>
           <p>
             상담 신청으로 수집한 개인정보는 상담 종료 후 1년간 보유하며, 기간이
             지나면 지체 없이 파기합니다. 다만 상담이 사건 수임으로 이어진 경우
@@ -65,7 +65,7 @@ export default function PrivacyPage() {
         </section>
 
         <section className={s.section}>
-          <h3 className={s.heading}>4. 개인정보의 파기 절차 및 방법</h3>
+          <h2 className={s.heading}>4. 개인정보의 파기 절차 및 방법</h2>
           <ul className={s.list}>
             <li>
               파기 절차: 보유 기간이 지나거나 처리 목적이 달성된 개인정보는 지체
@@ -79,7 +79,7 @@ export default function PrivacyPage() {
         </section>
 
         <section className={s.section}>
-          <h3 className={s.heading}>5. 개인정보의 제3자 제공</h3>
+          <h2 className={s.heading}>5. 개인정보의 제3자 제공</h2>
           <p>
             사무소는 정보주체의 개인정보를 제1항의 처리 목적 범위에서만
             처리하며, 정보주체의 동의가 있거나 법률에 특별한 규정이 있는 경우를
@@ -88,7 +88,7 @@ export default function PrivacyPage() {
         </section>
 
         <section className={s.section}>
-          <h3 className={s.heading}>6. 개인정보 처리의 위탁 및 국외 이전</h3>
+          <h2 className={s.heading}>6. 개인정보 처리의 위탁 및 국외 이전</h2>
           <p>
             사무소는 원활한 상담 접수를 위해 다음과 같이 개인정보 처리 업무를
             위탁하고 있으며, 수탁자의 서버가 국외에 있어 개인정보가 국외로
@@ -139,7 +139,7 @@ export default function PrivacyPage() {
         </section>
 
         <section className={s.section}>
-          <h3 className={s.heading}>7. 정보주체의 권리·의무 및 행사 방법</h3>
+          <h2 className={s.heading}>7. 정보주체의 권리·의무 및 행사 방법</h2>
           <p>
             정보주체는 사무소에 대해 언제든지 개인정보 열람, 정정·삭제, 처리정지
             및 동의 철회를 요구할 수 있습니다. 권리 행사는 아래 개인정보
@@ -150,7 +150,7 @@ export default function PrivacyPage() {
         </section>
 
         <section className={s.section}>
-          <h3 className={s.heading}>8. 개인정보의 안전성 확보조치</h3>
+          <h2 className={s.heading}>8. 개인정보의 안전성 확보조치</h2>
           <ul className={s.list}>
             <li>홈페이지와 신청서 전송 구간 전체에 암호화 통신(HTTPS) 적용</li>
             <li>
@@ -161,9 +161,9 @@ export default function PrivacyPage() {
         </section>
 
         <section className={s.section}>
-          <h3 className={s.heading}>
+          <h2 className={s.heading}>
             9. 개인정보 자동 수집 장치의 설치·운영 및 거부
-          </h3>
+          </h2>
           <p>
             사무소는 홈페이지 방문 통계를 위해 Vercel Web Analytics를
             사용합니다. 이 도구는 쿠키를 사용하지 않으며, 방문 페이지, 유입
@@ -173,7 +173,7 @@ export default function PrivacyPage() {
         </section>
 
         <section className={s.section}>
-          <h3 className={s.heading}>10. 개인정보 보호책임자</h3>
+          <h2 className={s.heading}>10. 개인정보 보호책임자</h2>
           <ul className={s.list}>
             <li>성명: 송지현 (대표변호사)</li>
             <li>전화: 062-222-8825</li>
@@ -182,7 +182,7 @@ export default function PrivacyPage() {
         </section>
 
         <section className={s.section}>
-          <h3 className={s.heading}>11. 권익침해 구제 방법</h3>
+          <h2 className={s.heading}>11. 권익침해 구제 방법</h2>
           <p>
             개인정보 침해에 대한 신고나 상담이 필요한 경우 아래 기관에 문의하실
             수 있습니다.
@@ -198,7 +198,7 @@ export default function PrivacyPage() {
         </section>
 
         <section className={s.section}>
-          <h3 className={s.heading}>12. 개인정보처리방침의 변경</h3>
+          <h2 className={s.heading}>12. 개인정보처리방침의 변경</h2>
           <p>
             이 개인정보처리방침은 2026년 12월 1일부터 적용됩니다. 내용이
             변경되는 경우 홈페이지를 통해 공지합니다.

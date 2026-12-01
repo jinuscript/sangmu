@@ -1,12 +1,13 @@
-import type { Metadata } from "next";
 import { ConsultationForm } from "@/features/consultation/ui";
 import s from "./ConsultationPage.module.css";
+import { pageMetadata } from "@/app/_lib/pageMetadata";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
   title: "온라인 상담 신청 | 법률사무소 상무",
   description:
     "변호사에게 온라인으로 법률 상담을 신청하세요. 상담 분야와 내용을 남겨 주시면 담당 변호사가 확인 후 연락드립니다.",
-};
+  path: "/consultation",
+});
 
 export default function ConsultationPage() {
   return (

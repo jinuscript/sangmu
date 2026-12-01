@@ -7,6 +7,7 @@ import {
 } from "@/app/(home)/_sections";
 import s from "./HomePage.module.css";
 import { pageMetadata } from "@/app/_lib/pageMetadata";
+import { LegalServiceJsonLd } from "@/app/(home)/_components";
 
 export const metadata = pageMetadata({
   title: "송지현 변호사 | 가사·민사·형사 전문 법률사무소 상무",
@@ -18,6 +19,8 @@ export const metadata = pageMetadata({
 export default function HomePage() {
   return (
     <main className={s.HomePage}>
+      <LegalServiceJsonLd />
+
       {/* 1. 히어로 섹션 */}
       <HeroSection />
 

@@ -21,6 +21,14 @@ const data = {
     addressRegion: "광주광역시",
     addressCountry: "KR",
   },
+  openingHoursSpecification: [
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      opens: "09:00",
+      closes: "18:00",
+    },
+  ],
   areaServed: { "@type": "City", name: "광주광역시" },
   hasMap: "https://naver.me/Fw7bpa5p",
   sameAs: ["https://blog.naver.com/dkrltktma263"],

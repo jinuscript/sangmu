@@ -10,9 +10,9 @@ import { pageMetadata } from "@/app/_lib/pageMetadata";
 import { LegalServiceJsonLd } from "@/app/(home)/_components";
 
 export const metadata = pageMetadata({
-  title: "송지현 변호사 | 가사·민사·형사 전문 법률사무소 상무",
+  title: "광주 이혼·가사법 전문 변호사 송지현 | 법률사무소 상무",
   description:
-    "광주에서 활동하는 가사·민사·형사 전문 송지현 변호사입니다. 신속하고 믿을 수 있는 법률 상담을 제공합니다.",
+    "대한변호사협회 등록 이혼·가사법 전문 송지현 변호사입니다. 가사·민사·형사 사건을 상담부터 판결까지 직접 진행하며, 신속하고 믿을 수 있는 법률 상담을 제공합니다.",
   path: "/",
 });
 

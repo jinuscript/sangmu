@@ -33,6 +33,7 @@ export default function LocationSection() {
           </p>
           <p className={s.p}>지산동 714-20</p>
           <p className={s.p}>062-222-8825</p>
+          <p className={s.p}>운영시간: 평일 09:00 ~ 18:00</p>
         </div>
       </div>
     </section>

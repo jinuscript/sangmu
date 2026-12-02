@@ -19,6 +19,13 @@ export default function Footer() {
           <p className={s.p}>EMAIL: 8825song@naver.com</p>
         </address>
 
+        <nav className={s.links} aria-label="업무 분야">
+          <Link href="/practice-areas/family-law">가사</Link>
+          <Link href="/practice-areas/civil-law">민사</Link>
+          <Link href="/practice-areas/criminal-law">형사</Link>
+          <Link href="/consultation">온라인 상담</Link>
+        </nav>
+
         <Link className={s.privacy} href="/privacy">
           개인정보처리방침
         </Link>

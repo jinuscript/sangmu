@@ -3,14 +3,17 @@
 }
 
 .hero {
-  background-image: url("/home/hero.jpg");
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center;
+  position: relative;
   height: 100vh;
 }
 
+.bgImage {
+  object-fit: cover;
+  object-position: center;
+}
+
 .overlay {
+  position: relative;
   background-color: hsl(0, 0%, 0%, 50%);
   height: 100vh;
 }
@@ -26,6 +29,7 @@
 }
 
 .title {
+  display: block;
   font-size: 50px;
   font-weight: 400;
   text-align: center;

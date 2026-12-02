@@ -45,7 +45,9 @@
   background-color: #fff;
   border: 1px solid #dddddd;
   outline: none;
-  transition: border-color 200ms ease-in-out, box-shadow 200ms ease-in-out;
+  transition:
+    border-color 200ms ease-in-out,
+    box-shadow 200ms ease-in-out;
 }
 
 .input:focus {
@@ -177,4 +179,9 @@
   .row {
     grid-template-columns: 1fr;
   }
+}
+
+.privacyLink {
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }

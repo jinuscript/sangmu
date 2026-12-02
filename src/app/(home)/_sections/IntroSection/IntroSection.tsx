@@ -6,14 +6,14 @@ export default function IntroSection() {
     <section className={s.IntroSection} id="1">
       <div className={s.layoutContainer}>
         <div className={s.quoteContainer}>
-          <p className={s.quote}>끝까지 책임을 다하는 성실한 변호사</p>
+          <h2 className={s.quote}>끝까지 책임을 다하는 성실한 변호사</h2>
         </div>
 
         <div className={s.letterContainer}>
           <Image
             className={s.profileImg}
             src="/home/profile.jpg"
-            alt=""
+            alt="송지현 대표변호사"
             width={640}
             height={960}
           />
